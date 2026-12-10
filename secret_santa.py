@@ -93,7 +93,7 @@ def load_avoid_pairs(avoid_path, people):
 # Email wording used when no --settings file is given (or a key is left out).
 DEFAULT_SETTINGS = {
     "budget": "$50",
-    "event": "our Christmas celebration on Christmas Eve",
+    "event": "at our Christmas celebration on Christmas Eve",
     "from_name": "Santa's Head Elf",
     "signature": "Be merry,\nSanta's Head Elf",
 }
@@ -169,7 +169,7 @@ def build_email(giver, giftee, sender, settings=DEFAULT_SETTINGS):
         "Here's what they shared to help you shop:\n\n"
         f"{format_answers(giftee)}\n\n"
         f"Remember: {settings['budget']} limit, and keep it a secret! 🤫\n"
-        f"See you at {settings['event']}!\n\n"
+        f"See you {settings['event']}!\n\n"
         f"{settings['signature']}"
     )
     return msg

@@ -85,7 +85,7 @@ Each line is a `key: value` pair. Lines starting with `#` are ignored, and `\n` 
 
 ```
 budget: $50
-event: our Christmas celebration on Christmas Eve
+event: at our Christmas celebration on Christmas Eve
 from_name: Elfie, Santa's Head Elf
 signature: Be merry,\nElfie 🧝🏽‍♀️
 ```
@@ -93,7 +93,7 @@ signature: Be merry,\nElfie 🧝🏽‍♀️
 | Setting | Where it shows up | Default |
 | --- | --- | --- |
 | `budget` | "Remember: **$50** limit, and keep it a secret!" | `$50` |
-| `event` | "See you at **our Christmas celebration on Christmas Eve**!" | `our Christmas celebration on Christmas Eve` |
+| `event` | "See you **at our Christmas celebration on Christmas Eve**!" (or just `on 12/25`) | `at our Christmas celebration on Christmas Eve` |
 | `from_name` | The sender name people see in their inbox | `Santa's Head Elf` |
 | `signature` | The sign-off at the bottom of the email | `Be merry,\nSanta's Head Elf` |
 
