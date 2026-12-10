@@ -90,6 +90,9 @@ from_name: Elfie, Santa's Head Elf
 signature: Be merry,\nElfie 🧝🏽‍♀️
 ```
 
+> [!NOTE]
+> Every setting has to fit on one line of the file. Any line break you want in the email must be written as `\n` (for example, `Be merry,\nElfie`). Pressing Enter in the middle of a setting splits it into a second line that the script can't read, so the run stops with an error.
+
 | Setting | Where it shows up | Default |
 | --- | --- | --- |
 | `budget` | "Remember: **$50** limit, and keep it a secret!" | `$50` |
