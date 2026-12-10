@@ -109,3 +109,7 @@ The `examples/` folder has a sample CSV full of reindeer (`EXAMPLE_Secret_Santa_
 ## 🔒 Privacy
 
 Real form responses and avoid files contain names, emails and personal answers, so `.gitignore` keeps all CSVs and `avoid.txt` out of the repo. Only the fake files in `examples/` are committed.
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 Diana Juarez ([diana3982](https://github.com/diana3982))
