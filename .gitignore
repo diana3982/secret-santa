@@ -1,0 +1,23 @@
+# Passwords: never commit these
+santas_cookies*
+
+# Real Secret Santa data: names, emails and personal answers
+*.csv
+avoid.txt
+*avoid*.txt
+
+# Local-only folders
+images/
+test/
+TEST/
+
+# Fake sample data is safe to share
+!examples/*.csv
+!examples/*avoid*.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

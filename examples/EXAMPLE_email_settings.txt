@@ -1,0 +1,8 @@
+# Email wording for the match emails. Lines starting with # are ignored.
+# Any setting you leave out uses the script's default.
+# Use \n for a line break (handy for a multi-line signature).
+
+budget: $50
+event: the North Pole holiday party on December 24th
+from_name: Elfie, Santa's Head Elf
+signature: Be merry,\nElfie 🧝🏽‍♀️
