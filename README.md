@@ -68,7 +68,7 @@ The avoid file has one pair per line, separated by a comma. Each pair works both
 
 ```
 Rudolph, Comet
-Dasher, Blitzen
+Mrs clause, Santa
 ```
 
 Names have to match what people typed in the Form (capital letters don't matter). If a name isn't found, the script stops and tells you which one, so a typo can never quietly let an avoided pair through.
