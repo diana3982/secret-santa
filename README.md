@@ -67,8 +67,8 @@ python3 secret_santa.py responses.csv --sender your.elf@EXAMPLE.com --avoid avoi
 The avoid file has one pair per line, separated by a comma. Each pair works both ways:
 
 ```
-Rudolph, Comet
-Mrs clause, Santa
+Santa, Mrs clause
+Comet, Rudolph
 ```
 
 Names have to match what people typed in the Form (capital letters don't matter). If a name isn't found, the script stops and tells you which one, so a typo can never quietly let an avoided pair through.
@@ -84,8 +84,12 @@ python3 secret_santa.py responses.csv --sender your.elf@EXAMPLE.com --settings e
 Each line is a `key: value` pair. Lines starting with `#` are ignored, and `\n` starts a new line, so a signature can span several lines:
 
 ```
+# Email wording for the match emails. Lines starting with # are ignored.
+# Any setting you leave out uses the script's default.
+# Use \n for a line break (handy for a multi-line signature).
+
 budget: $50
-event: at our Christmas celebration on Christmas Eve
+event: at the North Pole holiday party on December 24th
 from_name: Elfie, Santa's Head Elf
 signature: Be merry,\nElfie 🧝🏽‍♀️
 ```
@@ -104,11 +108,11 @@ Any setting you leave out uses its default, and without `--settings` every defau
 
 ## 🦌 Try it out
 
-The `examples/` folder has a sample CSV full of reindeer (`EXAMPLE_Secret_Santa_2026.csv`) a sample avoid file (`EXAMPLE_avoid.txt`) and a sample settings file (`EXAMPLE_email_settings.txt`). Every email address in it is fake, so change them to addresses you own before doing a test send.
+The `examples/` folder has a sample CSV full of reindeer (`EXAMPLE_Secret_Santa_2026.csv`), a sample avoid file (`EXAMPLE_avoid.txt`), and a sample settings file (`EXAMPLE_email_settings.txt`). Every email address in the CSV is fake, so change them to addresses you own before doing a test send.
 
 ## 🔒 Privacy
 
-Real form responses and avoid files contain names, emails and personal answers, so `.gitignore` keeps all CSVs and `avoid.txt` out of the repo. Only the fake files in `examples/` are committed.
+Real form responses and avoid files contain names, emails and personal answers, so `.gitignore` keeps all CSVs, any avoid file, and the local `TEST/` and `real/` folders out of the repo. Only the fake files in `examples/` are committed.
 
 ## 📄 License
 
