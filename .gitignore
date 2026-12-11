@@ -3,13 +3,15 @@ santas_cookies*
 
 # Real Secret Santa data: names, emails and personal answers
 *.csv
-avoid.txt
-*avoid*.txt
+*avoid*
 
 # Local-only folders
 images/
 test/
 TEST/
+Real/
+real/
+REAL/
 
 # Fake sample data is safe to share
 !examples/*.csv
